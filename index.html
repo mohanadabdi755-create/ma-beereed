@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Baasto Stadium</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGIN PAGE -->
+<div id="loginPage" class="login-box">
+  <h2>Admin Login</h2>
+  <input id="username" placeholder="Admin Username">
+  <input id="password" type="password" placeholder="Password">
+  <label>
+    <input type="checkbox" onclick="togglePassword()"> Show Password
+  </label>
+  <button onclick="login()">Login</button>
+  <p class="hint">admin / admin2025</p>
+  <p id="loginMsg" class="error"></p>
+</div>
+
+<!-- APP -->
+<div id="app">
+
+  <header>
+    <h1>Baasto Stadium Dashboard</h1>
+    <nav>
+      <button onclick="showPage('home')">Home</button>
+      <button onclick="showPage('booking')">Booking</button>
+      <button onclick="showPage('clients')">View Clients</button>
+      <button onclick="showPage('about')">About</button>
+      <button onclick="showPage('contact')">Contact</button>
+      <button onclick="logout()">Logout</button>
+    </nav>
+  </header>
+
+  <!-- HOME -->
+  <section id="home" class="page active">
+    <h2>Ku Soo Dhawoow Baasto Stadium</h2>
+    <p>Maamul iyo booking fudud oo dhameystiran.</p>
+  </section>
+
+  <!-- BOOKING -->
+  <section id="booking" class="page">
+    <h2>Booking</h2>
+    <div class="form-group">
+      <input id="client" placeholder="Client Name">
+      <input id="phone" placeholder="Phone Number">
+      <input id="price" type="number" placeholder="Price">
+    </div>
+    <h3>Dooro Maalin</h3>
+    <div id="days" class="days"></div>
+    <h3>Waqti Bannaan & La Heystay</h3>
+    <div id="timeSlots" class="slots"></div>
+    <button onclick="addBooking()">Save Booking</button>
+  </section>
+
+  <!-- VIEW CLIENTS -->
+  <section id="clients" class="page">
+    <h2>View Clients</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Name</th>
+          <th>Phone</th>
+          <th>Day</th>
+          <th>Time</th>
+          <th>Price</th>
+        </tr>
+      </thead>
+      <tbody id="clientsList"></tbody>
+    </table>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="page">
+    <h2>About Us</h2>
+    <p>Baasto Stadium waa meesha ugu fiican ee lagu qabto ciyaaraha iyo events-ka.</p>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="page">
+    <h2>Contact Us</h2>
+    <p>Email: info@baastostadium.com</p>
+    <p>Phone: +252 61 000 0000</p>
+  </section>
+
+</div>
+
+<script src="javascript.js"></script>
+</body>
+</html>

@@ -1,0 +1,165 @@
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+  background:#f2f2f2;
+}
+
+/* LOGIN */
+.login-box{
+  width:350px;
+  margin:120px auto;
+  background:#1e90ff;
+  padding:30px;
+  border-radius:10px;
+  color:#fff;
+  text-align:center;
+  box-shadow:0 4px 15px rgba(0,0,0,0.2);
+}
+
+.login-box input, button{
+  width:100%;
+  padding:10px;
+  margin:8px 0;
+  border-radius:5px;
+  border:none;
+  font-size:14px;
+}
+
+.login-box button{
+  background:#333;
+  color:#fff;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.login-box button:hover{
+  background:#555;
+}
+
+.login-box .error{
+  color:#ffdddd;
+  margin-top:5px;
+}
+
+/* HEADER */
+header{
+  background:#1e90ff;
+  color:#fff;
+  padding:15px 0;
+  text-align:center;
+  box-shadow:0 2px 10px rgba(0,0,0,0.2);
+}
+
+nav{
+  margin-top:10px;
+}
+
+nav button{
+  margin:5px;
+  padding:8px 12px;
+  cursor:pointer;
+  border:none;
+  border-radius:5px;
+  background:#fff;
+  color:#1e90ff;
+  font-weight:bold;
+  transition:0.3s;
+}
+
+nav button:hover{
+  background:#f0f0f0;
+}
+
+/* PAGES */
+.page{
+  display:none;
+  padding:20px;
+}
+
+.page.active{
+  display:block;
+  animation:fadeIn 0.3s;
+}
+
+@keyframes fadeIn{
+  from {opacity:0;}
+  to {opacity:1;}
+}
+
+/* DAYS */
+.days{
+  display:grid;
+  grid-template-columns:repeat(7,1fr);
+  gap:6px;
+  margin-bottom:10px;
+}
+
+.day{
+  background:#ddd;
+  padding:8px;
+  text-align:center;
+  border-radius:5px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.day:hover{
+  background:#bbb;
+}
+
+.day.active{
+  background:#1e90ff;
+  color:#fff;
+  font-weight:bold;
+}
+
+/* TIME SLOTS */
+.slots{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(80px,1fr));
+  gap:8px;
+  margin-bottom:10px;
+}
+
+.slot{
+  padding:8px;
+  border-radius:5px;
+  text-align:center;
+  cursor:pointer;
+  font-weight:bold;
+  transition:0.2s;
+}
+
+.slot.free{ background:#c8f7c5; }
+.slot.booked{ background:#f7c5c5; cursor:not-allowed; color:#333; }
+.slot.active{ border:2px solid #333; }
+
+/* BUTTONS */
+button{
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:hover{
+  opacity:0.9;
+}
+
+/* TABLE */
+table{
+  width:100%;
+  border-collapse:collapse;
+  background:#fff;
+  border-radius:5px;
+  overflow:hidden;
+  box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+th, td{
+  border:1px solid #ccc;
+  padding:8px;
+  text-align:center;
+}
+th{
+  background:#1e90ff;
+  color:#fff;
+}
